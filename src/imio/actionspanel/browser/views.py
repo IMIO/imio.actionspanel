@@ -712,8 +712,12 @@ class ActionsPanelView(BrowserView):
                 # path including portal_url or so, just take care that we do not have
                 # an image in a static resource folder
                 splittedIconPath = act["icon"].split("/")
-                if len(splittedIconPath) > 1 and "++resource++" in splittedIconPath[-2]:
-                    # keep last 2 parts of the path
+                if len(splittedIconPath) > 1 and (
+                    "++resource++" in splittedIconPath[-2]
+                    or splittedIconPath[-2].startswith("++plone++")
+                ):
+                    # keep last 2 parts of the path: the image is in a browser
+                    # resource directory or in a Plone 6 static directory
                     act["icon"] = "/".join(
                         (
                             splittedIconPath[-2],
