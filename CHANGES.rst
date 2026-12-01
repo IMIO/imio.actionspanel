@@ -28,6 +28,8 @@ Changelog
   [chris-adam]
 - Translate the default transition message (`Item state changed.`): Plone 6's status message template doesn't.
   [chris-adam]
+- Dropped support for Python 3.10.
+  [chris-adam]
 
 
 1.72 (2026-11-17)
