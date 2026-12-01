@@ -1079,7 +1079,7 @@ class TestActionsPanelView(BaseViewsTestCase):
         self.status_messages()
         self.assertIsNone(view.triggerTransition("unknown", ""))
         self.assertEqual(
-            [msg_type for msg, msg_type in self.status_messages()], ["warning"]
+            [msg_type for msg, msg_type in self.status_messages()], ["error"]
         )
         self.assertNotIn("folder", self.portal.objectIds())
 
