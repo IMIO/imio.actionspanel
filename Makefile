@@ -71,7 +71,7 @@ robot: oneof-plone bin/buildout  ## run robot tests in headless firefox
 
 .PHONY: robot-server
 robot-server:  ## Starts robot server (layer=<layer name in testing.py>, default ROBOT_ACCEPTANCE)
-	# run a robot file against it with: env MOZ_HEADLESS=1 ZSERVER_HOST=localhost ZSERVER_PORT=$(ZSERVER_PORT) LISTENER_PORT=$(LISTENER_PORT) bin/robot -v PLONE_MAJOR:$(firstword $(subst ., ,$(plone))) src/imio/actionspanel/tests/robot/test_actions_panel.robot
+	# run a robot file against it with: env MOZ_HEADLESS=1 ZSERVER_HOST=localhost ZSERVER_PORT=$(ZSERVER_PORT) LISTENER_PORT=$(LISTENER_PORT) bin/robot src/imio/actionspanel/tests/robot/test_actions_panel.robot
 	# --no-reload: the reload watchdog restarts the server when a template is read
 	env ZSERVER_HOST=localhost ZSERVER_PORT=$(ZSERVER_PORT) LISTENER_PORT=$(LISTENER_PORT) bin/robot-server --no-reload -v imio.actionspanel.testing.$(or $(layer),ROBOT_ACCEPTANCE)
 

@@ -1,11 +1,10 @@
 *** Settings ***
-Documentation  imio.actionspanel keywords, built on the ui_plone${PLONE_MAJOR}.robot keywords.
-...            Robot Framework 3.0 syntax (shared with the Plone 4.3 environment).
+Documentation  imio.actionspanel keywords, built on the ui_plone6.robot keywords.
 ...            The robot site (testing.ROBOT_ACCEPTANCE) shows two actions panels on every content:
 ...            buttons below the content (default params: transitions, delete, object_buttons actions)
 ...            and icons above it (delete with comments, arrows, add content, history).
 ...            Document.publish is a transition to confirm.
-Resource  ui_plone${PLONE_MAJOR}.robot
+Resource  ui_plone6.robot
 
 
 *** Variables ***
