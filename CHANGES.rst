@@ -35,6 +35,8 @@ Changelog
   [chris-adam]
 - Hide the uninstall profile from the add-ons screens (`INonInstallable`).
   [chris-adam]
+- Removed the `initialize()` Zope 2 product leftover (Plone 6.2 only).
+  [chris-adam]
 
 
 1.72 (2026-11-17)
