@@ -38,6 +38,10 @@
       description="Uninstalls imio.actionspanel."
       provides="Products.GenericSetup.interfaces.EXTENSION" />
 
+  <utility
+      factory=".setuphandlers.HiddenProfiles"
+      name="imio.actionspanel" />
+
   <!-- Enable this if using IContentDeletable adapters or this will
        not be checked by Plone upon default deletion (manage_deleteObjects) -->
   <!--subscriber for="OFS.interfaces.IItem
