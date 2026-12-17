@@ -1,7 +1,5 @@
 *** Settings ***
-Documentation  Plone 6 Classic UI keywords.
-...            Selectors checked on Plone 6.1 (collective.contact.contactlist) and, for the keywords used by
-...            imio.actionspanel, on Plone 6.2 (phase 7).
+Documentation  Plone 6.2 Classic UI keywords.
 Resource  plone/app/robotframework/selenium.robot
 Resource  plone/app/robotframework/keywords.robot
 Library  Remote  ${PLONE_URL}/RobotRemote

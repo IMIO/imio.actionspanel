@@ -1,10 +1,10 @@
 *** Settings ***
-Documentation  imio.actionspanel keywords, built on the ui_plone6.robot keywords.
+Documentation  imio.actionspanel keywords, built on the ui_plone.robot keywords.
 ...            The robot site (testing.ROBOT_ACCEPTANCE) shows two actions panels on every content:
 ...            buttons below the content (default params: transitions, delete, object_buttons actions)
 ...            and icons above it (delete with comments, arrows, add content, history).
 ...            Document.publish is a transition to confirm.
-Resource  ui_plone6.robot
+Resource  ui_plone.robot
 
 
 *** Variables ***

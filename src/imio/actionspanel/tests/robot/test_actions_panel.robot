@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  Actions panel of a content, as buttons below it and as icons above it.
-...            Plone selectors are in ui_plone6.robot.
+...            Plone selectors are in ui_plone.robot.
 Resource  imio_actionspanel.robot
 Test Setup  Open a manager browser with a folder
 Test Teardown  Close all browsers
