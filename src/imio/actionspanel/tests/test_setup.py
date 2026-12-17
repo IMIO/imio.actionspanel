@@ -61,12 +61,14 @@ class TestSetup(IntegrationTestCase):
         )
 
     def test_resources(self):
-        # former skin elements relied on by dependents (Plone 4 skin layer actionspanel_plone)
+        # relied on by dependents: former skin elements (Plone 4 skin layer actionspanel_plone),
+        # history.gif (Products.PloneMeeting templates)
         for name in (
             "folder_position",
             "folder_position_typeaware",
             "++resource++imio.actionspanel/rename_icon.gif",
             "++resource++imio.actionspanel/extedit_icon.png",
+            "++resource++imio.actionspanel/history.gif",
         ):
             self.assertTrue(self.portal.restrictedTraverse(name))
         self.assertNotIn("actionspanel_plone", self.portal.portal_skins.objectIds())

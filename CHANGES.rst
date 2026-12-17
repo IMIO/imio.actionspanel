@@ -30,6 +30,9 @@ Changelog
   [chris-adam]
 - Dropped support for Python 3.10.
   [chris-adam]
+- Not triggerable transitions: `exclamation-lg` icon of `@@iconresolver` instead of `notTriggerableTransition.gif`;
+  removed the unused images (`arrow*.png`, `history_last_event_has_comment.gif`).
+  [chris-adam]
 
 
 1.72 (2026-11-17)
